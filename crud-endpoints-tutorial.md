@@ -1,14 +1,5 @@
 # CRUD Endpoints Tutorial
 
-## Setup Requirements
-
-For prerequisites, tool installation, project creation, and connection string configuration, please refer to the following sections in the [README.md](../README.md):
-
-- [Prerequisites](../README.md#prerequisites)
-- [Installation](../README.md#installation)
-- [Create a New Project](../README.md#create-a-new-project)
-- [Change Connection Strings](../README.md#change-connection-strings)
-
 ## Creating Product CRUD Endpoints
 
 ### Entity
@@ -84,5 +75,5 @@ Default credentials:
 ## Testing Your Endpoints
 
 For instructions on running and testing your endpoints, refer to:
-- [Run the Project](../README.md#run-the-project)
-- [Run the Tests](../README.md#run-the-tests)
+- [Run the Project](Home#run-the-project)
+- [Run the Tests](Home#run-the-tests)

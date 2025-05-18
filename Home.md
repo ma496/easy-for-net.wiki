@@ -265,7 +265,7 @@ Thank you for your support! 👍
 
 For detailed instructions and guides, please refer to the following documents:
 
-- [CRUD Endpoints Tutorial](crud-endpoints-tutorial.md) - Step-by-step guide for creating CRUD endpoints
-- [Endpoint Commands Reference](endpoint-commands.md) - Complete reference for all endpoint generation commands
-- [Authentication & Authorization](authentication-and-authorization.md) - Detailed guide on authentication and authorization
-- [Send Email Guide](send-email.md) - Instructions for sending emails using the background email service
+- [CRUD Endpoints Tutorial](crud-endpoints-tutorial) - Step-by-step guide for creating CRUD endpoints
+- [Endpoint Commands Reference](endpoint-commands) - Complete reference for all endpoint generation commands
+- [Authentication & Authorization](authentication-and-authorization) - Detailed guide on authentication and authorization
+- [Send Email Guide](send-email) - Instructions for sending emails using the background email service
