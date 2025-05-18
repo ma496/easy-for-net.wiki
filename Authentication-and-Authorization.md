@@ -1,5 +1,3 @@
-# Authentication & Authorization Implementation
-
 ## Overview
 The system implements a dual authentication mechanism using both JWT tokens and cookies, with a role-based permission system.
 

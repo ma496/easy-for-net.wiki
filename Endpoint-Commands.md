@@ -1,5 +1,3 @@
-# Endpoints Commands
-
 ## CRUD Endpoints Commands
 
 ### CRUD Endpoint Command

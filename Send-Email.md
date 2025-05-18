@@ -1,7 +1,3 @@
-# Send Emails Using IEmailBackgroundJobs
-
-This document explains how to send emails using the `IEmailBackgroundJobs` service in the backend application.
-
 ## Overview
 
 The `IEmailBackgroundJobs` service provides an asynchronous way to send emails using Hangfire for background job processing. This approach prevents email sending from blocking the main application thread.

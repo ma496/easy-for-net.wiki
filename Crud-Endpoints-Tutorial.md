@@ -1,5 +1,3 @@
-# CRUD Endpoints Tutorial
-
 ## Creating Product CRUD Endpoints
 
 ### Entity
@@ -71,9 +69,3 @@ Now you can run the project with `dotnet run` and test the endpoints.
 Default credentials:
 - Username: admin
 - Password: Admin#123
-
-## Testing Your Endpoints
-
-For instructions on running and testing your endpoints, refer to:
-- [Run the Project](Home#run-the-project)
-- [Run the Tests](Home#run-the-tests)
