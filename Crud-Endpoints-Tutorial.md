@@ -1,6 +1,8 @@
 ## Creating Product CRUD Endpoints
 
-### Entity
+### Backend
+
+#### Entity
 
 Create a new entity class in the `Source/Data/Entities` folder. For example, `Product.cs`:
 
@@ -15,7 +17,7 @@ public class Product : AuditableEntity<Guid>
 }
 ```
 
-### AppDbContext
+#### AppDbContext
 
 Add Products property to `AppDbContext` class:
 
@@ -23,7 +25,7 @@ Add Products property to `AppDbContext` class:
 public DbSet<Product> Products { get; set; }
 ```
 
-### Add New Migration
+#### Add New Migration
 
 Go to `Source` directory and run the following command to add a new migration:
 
@@ -31,7 +33,7 @@ Go to `Source` directory and run the following command to add a new migration:
 dotnet ef migrations add AddProduct
 ```
 
-### Generate Crud Endpoints
+#### Generate Crud Endpoints
 
 In `Source` directory, run the following command to generate CRUD endpoints:
 
@@ -69,3 +71,17 @@ Now you can run the project with `dotnet run` and test the endpoints.
 Default credentials:
 - Username: admin
 - Password: Admin#123
+
+### Frontend
+
+#### Create RTK Query Endpoints
+
+Create a products directory in the `frontend/web/store/api`, under products directory create dto folder and products-api.ts file.
+For reference, check the `frontend/web/store/api/users` directory.
+
+#### Create Crud Pages
+
+Create crud pages in the `frontend/web/app/(defaults)/products` directory.
+For reference, check the `frontend/web/app/(defaults)/users` directory.
+
+
