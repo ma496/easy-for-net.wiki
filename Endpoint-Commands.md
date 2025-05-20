@@ -1,8 +1,8 @@
-## CRUD Endpoints Commands
+## Endpoints Commands
 
 ### CRUD Endpoint Command
 
-**Command:** `dotnet fet crudendpoint` or `dotnet fet crud`
+**Command:** `dotnet efn crudendpoint` or `dotnet efn crud`
 
 **Description:** Create CRUD endpoints (Create, Read, Update, Delete, List) for an entity.
 
@@ -16,7 +16,7 @@
 
 ### Create Endpoint Command
 
-**Command:** `dotnet fet createendpoint` or `dotnet fet cep`
+**Command:** `dotnet efn createendpoint` or `dotnet efn cep`
 
 **Description:** Create an endpoint with request, response, validator, and mapper.
 
@@ -33,7 +33,7 @@
 
 ### Update Endpoint Command
 
-**Command:** `dotnet fet updateendpoint` or `dotnet fet uep`
+**Command:** `dotnet efn updateendpoint` or `dotnet efn uep`
 
 **Description:** Update an endpoint with request, response, validator, and mapper.
 
@@ -50,7 +50,7 @@
 
 ### Get Endpoint Command
 
-**Command:** `dotnet fet getendpoint` or `dotnet fet gep`
+**Command:** `dotnet efn getendpoint` or `dotnet efn gep`
 
 **Description:** Get an endpoint with request, response, validator, and mapper.
 
@@ -67,7 +67,7 @@
 
 ### List Endpoint Command
 
-**Command:** `dotnet fet listendpoint` or `dotnet fet lep`
+**Command:** `dotnet efn listendpoint` or `dotnet efn lep`
 
 **Description:** Create a list endpoint with request, response, validator, and mapper.
 
@@ -84,7 +84,7 @@
 
 ### Delete Endpoint Command
 
-**Command:** `dotnet fet deleteendpoint` or `dotnet fet dep`
+**Command:** `dotnet efn deleteendpoint` or `dotnet efn dep`
 
 **Description:** Create a delete endpoint with request, response, and validator.
 
@@ -103,7 +103,7 @@
 
 ### Endpoint Command
 
-**Command:** `dotnet fet endpoint` or `dotnet fet ep`
+**Command:** `dotnet efn endpoint` or `dotnet efn ep`
 
 **Description:** Create an endpoint with request, response, validator, and mapper.
 
@@ -119,7 +119,7 @@
 
 ### Endpoint Without Mapper Command
 
-**Command:** `dotnet fet endpointwithoutmapper` or `dotnet fet epwm`
+**Command:** `dotnet efn endpointwithoutmapper` or `dotnet efn epwm`
 
 **Description:** Create an endpoint with request, response, and validator.
 
@@ -134,7 +134,7 @@
 
 ### Endpoint Without Response Command
 
-**Command:** `dotnet fet endpointwithoutresponse` or `dotnet fet epwr`
+**Command:** `dotnet efn endpointwithoutresponse` or `dotnet efn epwr`
 
 **Description:** Create an endpoint with request and validator.
 
@@ -149,7 +149,7 @@
 
 ### Endpoint Without Request Command
 
-**Command:** `dotnet fet endpointwithoutrequest` or `dotnet fet epwreq`
+**Command:** `dotnet efn endpointwithoutrequest` or `dotnet efn epwreq`
 
 **Description:** Create an endpoint with response.
 
@@ -164,7 +164,7 @@
 
 ### Endpoint Without Response and Request Command
 
-**Command:** `dotnet fet endpointwithoutresponseandrequest` or `dotnet fet epwrreq`
+**Command:** `dotnet efn endpointwithoutresponseandrequest` or `dotnet efn epwrreq`
 
 **Description:** Create an endpoint.
 

@@ -1,5 +1,9 @@
 ## Creating Product CRUD Endpoints
 
+You can create backend crud endpoints using `dotnet efn crud` command but you need to create entity then add it to `AppDbContext` and add new migration then run the command.
+For frontend you need to create RTK Query endpoints and crud pages.
+
+
 ### Backend
 
 #### Entity
@@ -38,7 +42,7 @@ dotnet ef migrations add AddProduct
 In `Source` directory, run the following command to generate CRUD endpoints:
 
 ```bash
-dotnet fet crud -n Product -pn Products -e Product -dc AppDbContext -auth true
+dotnet efn crud -n Product -pn Products -e Product -dc AppDbContext -auth true
 ```
 Command Explanation:
 
