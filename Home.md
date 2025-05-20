@@ -101,7 +101,7 @@ dotnet test
 
 ## Backend Project Architecture
 
-The project based on [fast-endpoints](https://fast-endpoints.com) framework that follows the REPR (Request-Endpoint-Response) design pattern with a slice architecture approach. This architecture provides:
+The project based on [fast-endpoints](https://fast-endpoints.com) framework that follows the REPR (Request-Endpoint-Response) design pattern with a vertical slice architecture approach. This architecture provides:
 
 - Clear separation of concerns
 - Maintainable and scalable codebase
@@ -184,7 +184,7 @@ backend/
 
 In the Features folder, all endpoints are organized systematically. For example, account-related endpoints such as login, refresh token, user info, change password, forget password, reset password and profile endpoints exist in the Account folder. User-related endpoints are in the Users folder, role-related endpoints in the Roles folder, and permission-related endpoints in the Permissions folder. Each endpoint has its own file, ensuring that everything related to a specific endpoint exists in one place. This approach allows you to confidently modify an endpoint without affecting others.
 
-In a slice architecture, features are organized into dedicated folders. For example, if you need to create an Inventory module, you would create an Inventory folder inside the Features folder, where all inventory-related endpoints reside. This approach is logical, maintainable, and scalable, making it suitable for projects of any size.
+In a vertical slice architecture, features are organized into dedicated folders. For example, if you need to create an Inventory module, you would create an Inventory folder inside the Features folder, where all inventory-related endpoints reside. This approach is logical, maintainable, and scalable, making it suitable for projects of any size.
 
 ### Frontend
 ```
